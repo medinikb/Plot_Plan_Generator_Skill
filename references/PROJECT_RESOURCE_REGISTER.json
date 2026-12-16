@@ -1,0 +1,146 @@
+[
+  {
+    "file": "OISD-STD-118_unlocked.pdf",
+    "sha256": "08f5a8b892104d302aaa5d69148bd464c27abab785e0ed8107c25094ddcb04fc",
+    "edition": "June 2025",
+    "reviewed_location": "PDF pp8,13,21,23\u201326; printed pp1,6,14,16\u201319",
+    "use": "Selected T1 cross-checks and fire-station fallback",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "OISD-STD-144_unlocked.pdf",
+    "sha256": "2c14439b7f8783c8bcdb1008513721e3690d556a59317063a78538cf6f637226",
+    "edition": "August 2026",
+    "reviewed_location": "PDF pp23\u201326; printed pp14\u201317",
+    "use": "Selected Table I cells; Table II and special notes HOLD",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "OISD-STD-150_unlocked.pdf",
+    "sha256": "1c90ff139d55b03a2b8e4dcb439d335abf5f036493813141d9298129bc5ec239",
+    "edition": "September 2021",
+    "reviewed_location": "PDF pp12\u201313; printed pp4\u20135",
+    "use": "Mound edge, MSV/ROV, road enclosure; remaining access HOLD",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "OISD-STD-244_unlocked.pdf",
+    "sha256": "0a9f12e668d1bce0e91119c0b9a43f00a921fb1a1949b957c89b13a69bdd0c85",
+    "edition": "January 2015",
+    "reviewed_location": "Cover and inherited clauses/tables 1\u20134 pp20\u201325",
+    "use": "Retain inherited 244 rule engine; independent complete verification pending",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "OISD-STD-113_unlocked.pdf",
+    "sha256": "9186d13da7db9f4c4484cf78abac9489dab705adaf2df4c89b94457013db8163",
+    "edition": "October 2013",
+    "reviewed_location": "PDF p14; printed p6",
+    "use": "Hazardous area discipline HOLD",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "OISD-STD-116_unlocked.pdf",
+    "sha256": "c10dcacc40ca513d39e4c490fabbc2cfa2f48fc28aff2d804513d668a9c36964",
+    "edition": "March 2022 errata",
+    "reviewed_location": "PDF p16; printed p7",
+    "use": "Refinery firewater discipline HOLD",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "OISD-STD-117_unlocked.pdf",
+    "sha256": "d9d76b048971f204b1bf82837538ef0c996d533df52ab4ad293cfa11e4ea594e",
+    "edition": "March 2022 errata",
+    "reviewed_location": "PDF p15; printed p6",
+    "use": "Terminal fire protection discipline HOLD",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "OISD-STD-141.pdf",
+    "sha256": "57072780cbd8cfd82c611c53952c8025aa953bc15e6654416b440bf98b28b2e9",
+    "edition": "August 2026 amendment",
+    "reviewed_location": "Cover; PDF p41 printed p33",
+    "use": "Pipeline route/ROW discipline HOLD",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "OISD-RP-157_unlocked.pdf",
+    "sha256": "5d335e0a15aa93702283e2f6a2cc9a6b913bae88353a967499cf95ea685265bb",
+    "edition": "August 2019",
+    "reviewed_location": "Cover; PDF p17 printed p10",
+    "use": "Transport safety discipline HOLD",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "ENGINEERING DRAWING BY N.D BHATT.pdf",
+    "sha256": "efe631dea7acfd145d1b9a8d07f4b2d9ef020d22bb095bfe0a0072eded1edd92",
+    "edition": "Supplied edition",
+    "reviewed_location": "PDF p47, chapter 3",
+    "use": "Line and lettering/dimension guidance",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "process-plant-layout-and-piping-design-bausbacher-1993.pdf",
+    "sha256": "11b23882d0fc2b099c66912af7a8fdf183e3345f5b7ec65c3b6f5eb08adea588",
+    "edition": "1993",
+    "reviewed_location": "PDF pp39\u201343,45\u201350; printed pp21\u201325,27\u201332",
+    "use": "Visual inspection of scanned pages; engineering methodology",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "pipe-drafting-and-design-gulf-professional-publishing-2021.pdf",
+    "sha256": "ed034e0dafa5ad92734c7c9d2cd97e6f4ee54ea51480002f498769b18c8a63f9",
+    "edition": "Supplied edition",
+    "reviewed_location": "PDF p214, ch9; ch10 printed pp217\u2013218",
+    "use": "Coordinates and engineering arrangement guidance",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "Technical Drawing with Engineering Graphics -- Frederick E. Giesecke Shawna Lockhart Marla Goodman Cindy -- ( WeLib.org ).pdf",
+    "sha256": "3c6176848cc6f37daca3d625045429827281dcd509a72ec297c9b7bc70e2e37b",
+    "edition": "Supplied edition",
+    "reviewed_location": "PDF pp529\u2013531; printed pp506\u2013508",
+    "use": "Dimension arrangement guidance",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "Panchgram_Overall Plot Plan.pdf",
+    "sha256": "08fc0bcb1ab3ad4c03ecab34537b79c6f962ce1754ff60b6da0d46e593b63dd3",
+    "edition": "Supplied drawing",
+    "reviewed_location": "Page 1 visually inspected",
+    "use": "Reference layout benchmark",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "Plot Plan SMT Rev2-#BW.pdf",
+    "sha256": "a4e1b5bad5f31a51440fb92ad37f41c6e1098f6f80da760a0e5fd965e4721762",
+    "edition": "Supplied drawing",
+    "reviewed_location": "Page 1 visually inspected",
+    "use": "Reference layout benchmark",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "S01 OF S03-P6-DRAFT-Tentative Plot Plan Jogighopa Marketing Terminal#07-12-2026.pdf",
+    "sha256": "91cb9962e07b0e1bee001a4ea746c91733ed5b6228b24c5695d9aa40d4780c39",
+    "edition": "P6 filename; title revision 03",
+    "reviewed_location": "Page 1, actual/minimum tables and document control",
+    "use": "Reference layout benchmark",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "TP-1ZZZA-PI-PPL-0001_C2.pdf",
+    "sha256": "8ed6f5d96df4913b81758d3a56042af5681692567760c9aae4a02ecc44a61fd4",
+    "edition": "C2 filename",
+    "reviewed_location": "Page 1 visually inspected; general notes 1\u20138",
+    "use": "Refinery benchmark, berm/coordinates/holds",
+    "scope": "Targeted review only; original not redistributed"
+  },
+  {
+    "file": "ROLE-AND-PROFESSIONAL-RESPONSIBILITY.txt",
+    "sha256": "a52b57cc2a7529969ca697af2a3378eff3cee38f8d607f085ab4f3e4397a639c",
+    "edition": "Supplied",
+    "reviewed_location": "Sections 1\u20134, 19\u201320",
+    "use": "Review and document control",
+    "scope": "Targeted review only; original not redistributed"
+  }
+]

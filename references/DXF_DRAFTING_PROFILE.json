@@ -1,0 +1,92 @@
+{
+  "version": "3.6.0",
+  "fonts": {
+    "PP_REGULAR": "arial.ttf",
+    "PP_BOLD": "arialbd.ttf"
+  },
+  "text_roles": {
+    "secondary": {
+      "paper_mm": 2.5,
+      "style": "PP_REGULAR"
+    },
+    "note": {
+      "paper_mm": 3.0,
+      "style": "PP_REGULAR"
+    },
+    "tag": {
+      "paper_mm": 3.5,
+      "style": "PP_BOLD"
+    },
+    "heading": {
+      "paper_mm": 5.0,
+      "style": "PP_BOLD"
+    },
+    "title": {
+      "paper_mm": 7.0,
+      "style": "PP_BOLD"
+    }
+  },
+  "weights": {
+    "PLOT_BOUNDARY": 70,
+    "BOUNDARY_FENCE": 35,
+    "TANK_OUTLINE": 50,
+    "EQUIPMENT": 25,
+    "DYKE_WALL": 50,
+    "BUILDING": 35,
+    "ROAD_EDGE": 50,
+    "ROAD_CENTER": 18,
+    "GRID": 13,
+    "EQUIPMENT_CENTER": 18,
+    "DIMENSION": 18,
+    "EXTENSION": 13,
+    "UNDERGROUND": 25,
+    "FUTURE": 25,
+    "EXISTING": 25,
+    "DEMOLITION": 25,
+    "FIREWATER": 35,
+    "DRAINAGE": 25,
+    "RAIL": 35,
+    "HATCH": 13,
+    "TEXT": 18,
+    "GATE": 35,
+    "REVISION": 25,
+    "DRAWING_BORDER": 70,
+    "TITLE_BLOCK": 35,
+    "VIEWPORT": 13,
+    "BOUNDARY_WALL": 70,
+    "LAND_NODE": 25,
+    "GREEN_BELT": 18,
+    "LICENSE_LIMIT": 25,
+    "RAIL_CENTER": 18,
+    "RAIL_SLEEPER": 18,
+    "RAIL_GANTRY": 35,
+    "PIPE_RACK": 35,
+    "PIPE_TRACK": 25,
+    "ROAD_GANTRY": 35,
+    "DRAIN": 25,
+    "TANK_FUTURE": 35,
+    "DYKE_FUTURE": 35,
+    "FLOW_ARROW": 25,
+    "KEY_PLAN": 18,
+    "SCHEDULE": 18,
+    "NORTH_SYMBOL": 25,
+    "GRID_LABEL": 13,
+    "SHEET_ZONE": 18,
+    "SHEET_NOTE": 18,
+    "PUMP_HOUSE": 35,
+    "UTILITY_BLOCK": 35,
+    "TANK_MS": 50,
+    "TANK_HSD": 50,
+    "TANK_ETHANOL": 50,
+    "TANK_BIODIESEL": 50
+  },
+  "source": "P&ID generator pid_engine.py / pid_sheet.py; adapted independently to plotted mm, not copied SVG units",
+  "preserve_colours": true,
+  "minimum_text_mm": 2.5,
+  "schedule_clearance_mm": {
+    "inner_frame": 3,
+    "horizontal_cell_padding": 3,
+    "vertical_cell_padding": 1,
+    "text_to_plotted_straight_line": 0.5
+  }
+}

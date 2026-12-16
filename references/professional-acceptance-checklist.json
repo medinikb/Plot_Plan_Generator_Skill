@@ -1,0 +1,288 @@
+{
+  "version": "3.5.0",
+  "purpose": "Target acceptance criteria for professional marketing-terminal drawing generation; not a compliance certificate or an implemented validator.",
+  "status_values": [
+    "PASS",
+    "FAIL",
+    "HOLD",
+    "NOT_APPLICABLE",
+    "NOT_CHECKED"
+  ],
+  "checks": [
+    {
+      "id": "GEO-01",
+      "requirement": "Survey polygon and external interfaces use verified coordinates; plant/true north and grid are consistent.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "GEO-02",
+      "requirement": "Rotated footprints, nested containment, curves and network geometry match approved inputs.",
+      "current_engine": "LOCAL_ROAD_MODULE_PARTIAL; GENERAL_ENGINE_UNSUPPORTED"
+    },
+    {
+      "id": "FAC-01",
+      "requirement": "Applicable tank, dyke, truck, rail, road, utility and pipe-rack assemblies use approved geometry and distinguish existing, proposed and future phases.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "CAD-01",
+      "requirement": "Editable CAD model with consistent units, named layers, line types, dimensions and printable sheet at declared scale.",
+      "current_engine": "CAD_DEMO_AND_SCAFFOLD_PARTIAL; GENERAL_ENGINE_UNSUPPORTED"
+    },
+    {
+      "id": "SHT-01",
+      "requirement": "Project-required title block, revision status, notes, legend, north arrow, grid, schedules and key plan are present and legible.",
+      "current_engine": "PARTIAL"
+    },
+    {
+      "id": "SHT-02",
+      "requirement": "No clipping or unintended label overlaps; white-paper plot retaining grey grid and full-size visual review meet project drafting standard.",
+      "current_engine": "MANUAL_REVIEW"
+    },
+    {
+      "id": "DAT-01",
+      "requirement": "Facility, tank, boundary and area schedules reconcile with the approved model and distinguish unknown values.",
+      "current_engine": "REFERENCE_REGISTER_CHECKER_PARTIAL"
+    },
+    {
+      "id": "RULE-01",
+      "requirement": "Every applicable clearance uses a controlled source, verified measurement basis and approved limit; missing criteria are HOLD.",
+      "current_engine": "PARTIAL"
+    },
+    {
+      "id": "RULE-02",
+      "requirement": "Containment, road access, swept path, fire protection, hazardous area and other relevant engineering checks are validated independently.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "QA-01",
+      "requirement": "CAD, rendered outputs, schedules and clearance results agree; all engineering holds are disclosed and independent multidisciplinary review is recorded.",
+      "current_engine": "MANUAL_REVIEW"
+    },
+    {
+      "id": "GEO-03",
+      "requirement": "Multiple surveyed parcels and corridor geometry share a verified coordinate frame; land union reconciles without double counting.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "SHT-03",
+      "requirement": "Overall and detail views derive from one model with consistent IDs, sheet numbering, revisions and resolved callouts; NTS views not used for measurement.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "DAT-02",
+      "requirement": "Parcel, corridor, zoning and area schedules reconcile with geometry and approved local-unit conversions.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "DAT-03",
+      "requirement": "Tank schedules distinguish aboveground and underground vessels; service, capacity basis, count and source are traceable.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "MET-01",
+      "requirement": "Wind rose and north orientation use approved meteorological and survey sources.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "ZONE-01",
+      "requirement": "Licensed and de-licensed areas, future reservations and fencing are separately defined and verified.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "RULE-03",
+      "requirement": "Focused safety-distance tables and consolidated register use traceable geometry, controlled criteria, applicability and uncertainty; near-limit entries reviewed.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "NET-01",
+      "requirement": "Rail spur and inter-area corridor connectivity and interfaces verified against approved design inputs.",
+      "current_engine": "UNSUPPORTED"
+    },
+    {
+      "id": "ACCESS-01",
+      "requirement": "Exactly one normal vehicle entry and one normal vehicle exit; unique IDs, separate boundary openings, clear widths dimensioned, directed arrows, continuous approach roads, connected internal road network. Owner-specific requirement; independently determine additional emergency access.",
+      "current_engine": "LEGACY_UNSUPPORTED; CAD_DEMO_PARTIAL"
+    },
+    {
+      "id": "ACCESS-02",
+      "requirement": "Verify external road tie-ins, vehicle swept paths, queuing, loading/parking circulation, emergency access and controlled applicable criteria. Unknowns HOLD; do not remove required emergency access.",
+      "current_engine": "MANUAL_REVIEW"
+    },
+    {
+      "id": "GRID-01",
+      "requirement": "Coordinate grid uses grey RGB 160,160,160 dotted pattern, dedicated layer, subordinate lineweight, plotted verification; approved exceptions explicitly recorded.",
+      "current_engine": "CAD_DEMO_AND_SCAFFOLD_SUPPORTED; PLOT_REVIEW_REQUIRED"
+    },
+    {
+      "id": "ROAD-01",
+      "requirement": "Apply ROAD_JUNCTION_STANDARD.md; approved radii and widths, tangent native arcs, trimmed network, interface matching and swept-path review.",
+      "current_engine": "LOCAL_ROAD_MODULE_PARTIAL; NETWORK_STITCHING_UNSUPPORTED"
+    },
+    {
+      "id": "ROAD-02",
+      "requirement": "Every straight road link has a native perpendicular edge-to-edge width dimension; verify link coverage, definition points and measurement in exported DXF. Omit road radius callouts from overall plans.",
+      "current_engine": "INTEGRATED_DEMO_SUPPORTED"
+    },
+    {
+      "id": "OPT-01",
+      "requirement": "Common frozen design basis, scope and constraints; same capacity and mandatory reserves",
+      "current_engine": "AGENT_WORKFLOW"
+    },
+    {
+      "id": "OPT-02",
+      "requirement": "Land objective appropriate to free/fixed/multi-parcel project; polygon union and no double counting",
+      "current_engine": "CANDIDATE_SCREENING_PARTIAL"
+    },
+    {
+      "id": "OPT-03",
+      "requirement": "Explore distinct candidates and document bounds and rejections",
+      "current_engine": "AGENT_WORKFLOW"
+    },
+    {
+      "id": "OPT-04",
+      "requirement": "Three distinct A/B/C alternatives or explicit shortfall; no fabricated feasibility",
+      "current_engine": "CANDIDATE_SCREENING_PARTIAL"
+    },
+    {
+      "id": "OPT-05",
+      "requirement": "Hard constraints gate ranking; unknowns HOLD",
+      "current_engine": "SUBMITTED_EVIDENCE_SCREENING_ONLY"
+    },
+    {
+      "id": "OPT-06",
+      "requirement": "Area, utilization, road and pipe metrics, usable reserve and clearances from geometry",
+      "current_engine": "AREA_SCREENING_PARTIAL"
+    },
+    {
+      "id": "OPT-07",
+      "requirement": "Comparable cost basis and sensitivity, no invented prices",
+      "current_engine": "COST_BASIS_SCREENING_PARTIAL"
+    },
+    {
+      "id": "OPT-08",
+      "requirement": "Common objectives and Pareto trade-offs; no global optimum claim",
+      "current_engine": "PARETO_SCREENING_SUPPORTED"
+    },
+    {
+      "id": "OPT-09",
+      "requirement": "Separate editable CAD and companion deliverables for all selected options",
+      "current_engine": "AGENT_WORKFLOW_GENERAL_ENGINE_UNSUPPORTED"
+    },
+    {
+      "id": "OPT-10",
+      "requirement": "Independent per-option engineering and CAD verification",
+      "current_engine": "MANUAL_AND_EXTERNAL_QA"
+    },
+    {
+      "id": "OPT-11",
+      "requirement": "Decision comparison, search log, holds and recommendation",
+      "current_engine": "REPORT_PARTIAL"
+    },
+    {
+      "id": "OISD-01",
+      "requirement": "Automatic all-pair distances from canonical geometry, source traceable table selection and notes",
+      "current_engine": "SCREENING_IMPLEMENTED; INDEPENDENT REVIEW REQUIRED"
+    },
+    {
+      "id": "OISD-02",
+      "requirement": "Fail-closed containment volume and freeboard review, missing design data HOLD",
+      "current_engine": "SCREENING_IMPLEMENTED; INDEPENDENT REVIEW REQUIRED"
+    },
+    {
+      "id": "OISD-03",
+      "requirement": "Independent road-bounded dyke cells and functional block segregation",
+      "current_engine": "SCREENING_IMPLEMENTED; INDEPENDENT REVIEW REQUIRED"
+    },
+    {
+      "id": "OISD-04",
+      "requirement": "Reject or hold any candidate with unresolved safety constraints before optimization",
+      "current_engine": "SCREENING_IMPLEMENTED; INDEPENDENT REVIEW REQUIRED"
+    },
+    {
+      "id": "OISD-05",
+      "requirement": "Controlled edition and statutory reconciliation before compliance release",
+      "current_engine": "SCREENING_IMPLEMENTED; INDEPENDENT REVIEW REQUIRED"
+    },
+    {
+      "id": "COMPACT-01",
+      "requirement": "Free X/Y land extents or immutable fixed survey parcel; never force an indicative plot size",
+      "current_engine": "STUDY_SPECIFIC_FREE_BOUNDARY_OPTIMIZER"
+    },
+    {
+      "id": "COMPACT-02",
+      "requirement": "Minimum owner 15 m actual road-edge setback from registered battery limits, with source and berm holds",
+      "current_engine": "NUMERICAL_SCREENING_IMPLEMENTED"
+    },
+    {
+      "id": "COMPACT-03",
+      "requirement": "Residual candidate future land only; no unrequested parcel enlargement",
+      "current_engine": "VACANT_CELL_SCREENING_IMPLEMENTED"
+    },
+    {
+      "id": "COMPACT-04",
+      "requirement": "Dynamic fitting scale, native road setback dimensions, full geometry recheck",
+      "current_engine": "DEMO_IMPLEMENTED"
+    },
+    {
+      "id": "SITING-01",
+      "requirement": "Gate-facing admin, fire station, firewater and water utility footprints in all options",
+      "current_engine": "NUMERICAL_SCREENING_IMPLEMENTED"
+    },
+    {
+      "id": "SITING-02",
+      "requirement": "At least one control-room-behind-admin arrangement; separate road block and safety checks",
+      "current_engine": "DEMO_A_ENFORCED"
+    },
+    {
+      "id": "SITING-03",
+      "requirement": "Access travel distance, approved frontage criteria and utility inventory independently reviewed",
+      "current_engine": "HOLD_PENDING_DESIGN_INPUTS"
+    },
+    {
+      "id": "ZONE-REAR-01",
+      "requirement": "Every product dyke lies wholly behind all registered non-product facility footprints relative to actual gate frontage; water tanks remain at frontage; no silent fixed-interface exception.",
+      "current_engine": "FULL_FOOTPRINT_ORDERING_SCREEN_IMPLEMENTED; GENERAL_REPOSITIONING_UNSUPPORTED"
+    },
+    {
+      "id": "FUTURE-RESIDUAL-01",
+      "requirement": "Calculated rear residual area and percent of actual legal land behind all current facilities and roads; no default minimum; exclude known no-build polygons",
+      "current_engine": "NUMERICAL_SCREENING_IMPLEMENTED"
+    },
+    {
+      "id": "RAIL-50-01",
+      "requirement": "All options total 50 wagons; actual continuous loading geometry, common pitch and end allowances, one or two active spurs",
+      "current_engine": "NUMERICAL_SCREENING_IMPLEMENTED"
+    },
+    {
+      "id": "RAIL-50-02",
+      "requirement": "At least one single spur and one double spur option, common design basis",
+      "current_engine": "CROSS_OPTION_SCREEN_IMPLEMENTED"
+    },
+    {
+      "id": "FUTURE-RAIL-CAD-01",
+      "requirement": "Reserve polygon and rail capacity schedule match actual native CAD; independently review railway operation and future developability",
+      "current_engine": "HOLD_PENDING_NEW_CAD_AND_APPROVED_INPUTS"
+    },
+    {
+      "id": "CAD-TEXT-01",
+      "requirement": "Native controlled editable text styles and paper-scaled minimum 2.5 mm lettering",
+      "current_engine": "IMPLEMENTED_SCREEN"
+    },
+    {
+      "id": "CAD-LW-01",
+      "requirement": "Native layer lineweight independent of colour; BYLAYER entities and object lineweights plotted",
+      "current_engine": "IMPLEMENTED_LAYER_SCREEN; PLOT_DRIVER_HOLD"
+    },
+    {
+      "id": "CAD-DIM-STYLE-01",
+      "requirement": "Native dimension lettering, arrow sizes, and dimension / extension lineweights",
+      "current_engine": "IMPLEMENTED_STYLE_SCREEN; GEOMETRY_AND_ASSOCIATIVITY_SEPARATE"
+    },
+    {
+      "id": "CAD-LEGIBILITY-01",
+      "requirement": "No unresolved label overlaps; full sheet inspection for label/geometry clash and viewport clipping",
+      "current_engine": "TEXT_BOUNDING_BOX_SCREEN; VISUAL_HOLD"
+    }
+  ]
+}

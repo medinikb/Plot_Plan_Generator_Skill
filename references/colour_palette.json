@@ -1,0 +1,98 @@
+{
+  "PLOT_BOUNDARY": [
+    "#982B35",
+    null
+  ],
+  "BOUNDARY_WALL": [
+    "#982B35",
+    null
+  ],
+  "BOUNDARY_FENCE": [
+    "#982B35",
+    null
+  ],
+  "ROAD_EDGE": [
+    "#455564",
+    null
+  ],
+  "ROAD_CENTER": [
+    "#87929D",
+    null
+  ],
+  "GATE": [
+    "#455564",
+    null
+  ],
+  "FLOW_ARROW": [
+    "#455564",
+    null
+  ],
+  "TANK_MS": [
+    "#1957A6",
+    null
+  ],
+  "TANK_HSD": [
+    "#A64A17",
+    null
+  ],
+  "TANK_ETHANOL": [
+    "#7942A5",
+    null
+  ],
+  "TANK_BIODIESEL": [
+    "#287343",
+    null
+  ],
+  "DYKE_WALL": [
+    "#683D2D",
+    null
+  ],
+  "PUMP_HOUSE": [
+    "#007D80",
+    null
+  ],
+  "FIREWATER": [
+    "#007BAA",
+    null
+  ],
+  "UTILITY_BLOCK": [
+    "#344B80",
+    null
+  ],
+  "BUILDING": [
+    "#4A6840",
+    null
+  ],
+  "ROAD_GANTRY": [
+    "#A02E67",
+    null
+  ],
+  "RAIL_GANTRY": [
+    "#66576D",
+    null
+  ],
+  "RAIL": [
+    "#66576D",
+    null
+  ],
+  "RAIL_SLEEPER": [
+    "#66576D",
+    null
+  ],
+  "PIPE_RACK": [
+    "#8B4737",
+    null
+  ],
+  "FUTURE": [
+    "#777777",
+    null
+  ],
+  "GREEN_BELT": [
+    "#557D51",
+    null
+  ],
+  "GRID": [
+    "#A0A0A0",
+    null
+  ]
+}

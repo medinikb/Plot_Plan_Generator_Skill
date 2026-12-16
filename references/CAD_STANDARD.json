@@ -1,0 +1,434 @@
+{
+  "version": "3.7.0",
+  "status": "proposed defaults",
+  "model_units": "mm",
+  "insunits": 4,
+  "sheet_mm": [
+    1189,
+    841
+  ],
+  "orientation": "landscape",
+  "model_scale": "1:1",
+  "scale_denominators": [
+    100,
+    200,
+    250,
+    500,
+    800,
+    1000,
+    1250,
+    1500,
+    2000,
+    2500,
+    5000
+  ],
+  "system_variables": {
+    "$LTSCALE": 1,
+    "$MSLTSCALE": 1,
+    "$PSLTSCALE": 0,
+    "$CELTSCALE": 1
+  },
+  "linetype_patterns_paper_mm": {
+    "PP_DOT": [
+      0.25,
+      -2
+    ],
+    "PP_DASH": [
+      4,
+      -2
+    ],
+    "PP_CENTER": [
+      8,
+      -2,
+      1,
+      -2
+    ],
+    "PP_PHANTOM": [
+      8,
+      -2,
+      1,
+      -2,
+      1,
+      -2
+    ],
+    "PP_FENCE": [
+      5,
+      -1.5,
+      0,
+      -1.5
+    ]
+  },
+  "layers": {
+    "PLOT_BOUNDARY": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 70,
+      "aci": 7
+    },
+    "BOUNDARY_FENCE": {
+      "linetype": "PP_FENCE",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "TANK_OUTLINE": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 50,
+      "aci": 7
+    },
+    "EQUIPMENT": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "DYKE_WALL": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 50,
+      "aci": 7
+    },
+    "BUILDING": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "ROAD_EDGE": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 50,
+      "aci": 7
+    },
+    "ROAD_CENTER": {
+      "linetype": "PP_CENTER",
+      "lineweight_100th_mm": 18,
+      "aci": 8
+    },
+    "GRID": {
+      "linetype": "PP_DOT",
+      "lineweight_100th_mm": 13,
+      "aci": 8,
+      "rgb": [
+        160,
+        160,
+        160
+      ]
+    },
+    "EQUIPMENT_CENTER": {
+      "linetype": "PP_CENTER",
+      "lineweight_100th_mm": 18,
+      "aci": 8
+    },
+    "DIMENSION": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    },
+    "EXTENSION": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 13,
+      "aci": 7
+    },
+    "UNDERGROUND": {
+      "linetype": "PP_DASH",
+      "lineweight_100th_mm": 25,
+      "aci": 8
+    },
+    "FUTURE": {
+      "linetype": "PP_PHANTOM",
+      "lineweight_100th_mm": 25,
+      "aci": 8
+    },
+    "EXISTING": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 25,
+      "aci": 8
+    },
+    "DEMOLITION": {
+      "linetype": "PP_DASH",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "FIREWATER": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 35,
+      "aci": 1
+    },
+    "DRAINAGE": {
+      "linetype": "PP_DASH",
+      "lineweight_100th_mm": 25,
+      "aci": 5
+    },
+    "RAIL": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "HATCH": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 13,
+      "aci": 8
+    },
+    "TEXT": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    },
+    "GATE": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "REVISION": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "DRAWING_BORDER": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 70,
+      "aci": 7
+    },
+    "TITLE_BLOCK": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "VIEWPORT": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 13,
+      "aci": 7,
+      "plot": false
+    },
+    "BOUNDARY_WALL": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 70,
+      "aci": 7
+    },
+    "LAND_NODE": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "GREEN_BELT": {
+      "linetype": "PP_DASH",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    },
+    "LICENSE_LIMIT": {
+      "linetype": "PP_PHANTOM",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "RAIL_CENTER": {
+      "linetype": "PP_CENTER",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    },
+    "RAIL_SLEEPER": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    },
+    "RAIL_GANTRY": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "PIPE_RACK": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "PIPE_TRACK": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "ROAD_GANTRY": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "DRAIN": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "TANK_FUTURE": {
+      "linetype": "PP_DASH",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "DYKE_FUTURE": {
+      "linetype": "PP_DASH",
+      "lineweight_100th_mm": 35,
+      "aci": 7
+    },
+    "FLOW_ARROW": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "KEY_PLAN": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    },
+    "SCHEDULE": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    },
+    "NORTH_SYMBOL": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 25,
+      "aci": 7
+    },
+    "GRID_LABEL": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 13,
+      "aci": 7
+    },
+    "SHEET_ZONE": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    },
+    "SHEET_NOTE": {
+      "linetype": "CONTINUOUS",
+      "lineweight_100th_mm": 18,
+      "aci": 7
+    }
+  },
+  "dimension_paper_mm": {
+    "text_height": 2.5,
+    "arrow_size": 2.0,
+    "extension_gap": 0.7,
+    "extension_overshoot": 1.2,
+    "text_gap": 0.8,
+    "first_offset": 15,
+    "band_spacing": 10
+  },
+  "text_paper_mm": {
+    "secondary": 2.5,
+    "note": 3.0,
+    "tag": 3.5,
+    "heading": 5.0,
+    "title": 7.0
+  },
+  "normal_gate_policy": {
+    "entry_count": 1,
+    "exit_count": 1,
+    "exception_requires_approval": true,
+    "policy": "Mandatory exactly one dedicated normal ENTRY and one dedicated normal EXIT for new owner marketing terminal layouts. Preserve existing approved geometry unless change authorized; independently determine emergency access; escalate conflicts."
+  },
+  "road_junction_policy": {
+    "reference": "ROAD_JUNCTION_STANDARD.md",
+    "edge_layer": "ROAD_EDGE",
+    "centerline_layer": "ROAD_CENTER",
+    "perpendicular_junction": "tangent_circular_returns",
+    "native_entities": [
+      "LINE",
+      "ARC",
+      "LWPOLYLINE"
+    ],
+    "default_return_radius_mm": null,
+    "default_bend_centerline_radius_mm": null,
+    "default_road_width_mm": null,
+    "missing_design_input": "HOLD",
+    "trim_redundant_edges": true,
+    "require_network_interface_check": true,
+    "require_native_dimensions_in_full_drawing": true,
+    "require_independent_swept_path_review": true
+  },
+  "display_units": {
+    "linear": "m",
+    "model_to_display": 0.001,
+    "decimal_places": 2,
+    "angular": "deg",
+    "area": "m2",
+    "capacity": "m3",
+    "policy": "Project override; exact model geometry retained; precision must reflect survey accuracy."
+  },
+  "grid_profiles": {
+    "default_dotted": "PP_DOT",
+    "SMT_reference": "PP_CENTER",
+    "preferred": "default_dotted",
+    "reference_note": "SMT historical chain/dash appearance is reference only. Owner-required PP_DOT grey grid; explicit owner/project authorization required for exceptions."
+  },
+  "symbol_profiles": {
+    "boundary_wall": "paired edges or wall hatch, actual width where known",
+    "barbed_wire_fence": "thin line with repeated X markers",
+    "rail_track": "paired rails with sleeper markers, separate track axis",
+    "pipe_rack": "two edges, transverse divisions and diagonal bracing",
+    "pipe_track": "two edges and diagonal hatch",
+    "future_tank": "dashed outline and FUTURE text, hatch when approved",
+    "gate": "opening and gate symbol, identify service",
+    "dyke": "physical inner and outer faces as applicable"
+  },
+  "sheet_profile": {
+    "name": "SMT-inspired A0",
+    "coordinate_origin": "bottom_left_paper_mm",
+    "zone_columns": 10,
+    "zone_rows": 7,
+    "frame_mm": [
+      20,
+      10,
+      1179,
+      831
+    ],
+    "panels_mm": {
+      "plan": [
+        25,
+        204,
+        985,
+        826
+      ],
+      "notes": [
+        995,
+        650,
+        1174,
+        826
+      ],
+      "area_chart": [
+        995,
+        590,
+        1174,
+        645
+      ],
+      "legend": [
+        995,
+        350,
+        1174,
+        585
+      ],
+      "key_plan": [
+        995,
+        205,
+        1174,
+        345
+      ],
+      "revision_title": [
+        995,
+        15,
+        1174,
+        200
+      ],
+      "building_register": [
+        25,
+        15,
+        235,
+        199
+      ],
+      "land_limits": [
+        240,
+        15,
+        490,
+        199
+      ],
+      "tank_schedule": [
+        495,
+        15,
+        985,
+        199
+      ]
+    },
+    "note": "Proposed panel positions inspired by reference, not measured template; adapt for data volume."
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "checks": {
+    "land": "PASS",
+    "green_belt": "PASS",
+    "tanks": "PASS",
+    "roads": "PASS"
+  },
+  "holds": [],
+  "not_checked": [
+    "CAD-to-register reconciliation",
+    "survey accuracy",
+    "full CAD topology and visual quality",
+    "engineering compliance and swept paths"
+  ],
+  "land": {
+    "area_m2": 4800.0,
+    "area_acres": 1.1861058310423935,
+    "perimeter_m": 320.0,
+    "segments": [
+      {
+        "from": "A",
+        "to": "B",
+        "length_m": 100.0
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "length_m": 60.0
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "length_m": 40.0
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "length_m": 20.0
+      },
+      {
+        "from": "E",
+        "to": "F",
+        "length_m": 60.0
+      },
+      {
+        "from": "F",
+        "to": "A",
+        "length_m": 40.0
+      }
+    ],
+    "angles": [
+      {
+        "node": "A",
+        "interior_deg": 90.0
+      },
+      {
+        "node": "B",
+        "interior_deg": 90.0
+      },
+      {
+        "node": "C",
+        "interior_deg": 90.0
+      },
+      {
+        "node": "D",
+        "interior_deg": 90.0
+      },
+      {
+        "node": "E",
+        "interior_deg": 270.0
+      },
+      {
+        "node": "F",
+        "interior_deg": 90.0
+      }
+    ],
+    "angle_sum_deg": 720.0
+  },
+  "green_belt": {
+    "area_m2": 1500.0,
+    "area_acres": 0.370658072200748,
+    "outside_land_m2": 0.0,
+    "percent": 31.25
+  },
+  "tank_schedule": {
+    "counts": {
+      "EXISTING": 1,
+      "NEW": 1,
+      "FUTURE": 1
+    },
+    "known_capacity_m3": {
+      "EXISTING": 100.0,
+      "NEW": 150.0,
+      "FUTURE": 200.0
+    },
+    "rows": [
+      {
+        "id": "1",
+        "tag": "DEMO-TK-1",
+        "status": "EXISTING",
+        "service": "SYNTHETIC",
+        "flash_point_class": "SYNTHETIC",
+        "stored_capacity_m3": 100,
+        "size": "illustrative",
+        "roof_type": "illustrative",
+        "farm": "DEMO",
+        "source": "Synthetic test only"
+      },
+      {
+        "id": "2",
+        "tag": "DEMO-TK-2",
+        "status": "NEW",
+        "service": "SYNTHETIC",
+        "flash_point_class": "SYNTHETIC",
+        "stored_capacity_m3": 150,
+        "size": "illustrative",
+        "roof_type": "illustrative",
+        "farm": "DEMO",
+        "source": "Synthetic test only"
+      },
+      {
+        "id": "3",
+        "tag": "DEMO-TK-3",
+        "status": "FUTURE",
+        "service": "SYNTHETIC",
+        "flash_point_class": "SYNTHETIC",
+        "stored_capacity_m3": 200,
+        "size": "illustrative",
+        "roof_type": "illustrative",
+        "farm": "DEMO",
+        "source": "Synthetic test only"
+      }
+    ]
+  },
+  "road_network": {
+    "status": "PASS",
+    "mismatches": [],
+    "dangling_ports": [],
+    "unreachable": [],
+    "reachable": [
+      "R1",
+      "R2"
+    ],
+    "scope": "declared interfaces and object graph only; no internal geometry, tangent heading, vehicle or swept-path verification"
+  },
+  "status": "PASS_SCOPED"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "title": "Illustrative marketing terminal",
+  "coordinate_reference": "Local metres, engineering north up",
+  "sheet": {"paper": "A3", "scale": 1000},
+  "site": {"x_m": 0, "y_m": 0, "width_m": 330, "height_m": 177},
+  "facilities": [
+    {"id": "T-101", "label": "Product tank A", "type": "tank", "geometry": {"x_m": 52, "y_m": 126, "diameter_m": 36}},
+    {"id": "T-102", "label": "Product tank B", "type": "tank", "geometry": {"x_m": 113, "y_m": 126, "diameter_m": 32}},
+    {"id": "PH-01", "label": "Product pumps", "type": "process", "geometry": {"x_m": 72, "y_m": 67, "width_m": 46, "height_m": 15}},
+    {"id": "LG-01", "label": "Truck gantry", "type": "logistics", "geometry": {"x_m": 160, "y_m": 94, "width_m": 79, "height_m": 23}},
+    {"id": "RAIL-01", "label": "Rail interface", "type": "logistics", "geometry": {"x_m": 157, "y_m": 140, "width_m": 152, "height_m": 13}},
+    {"id": "FW-01", "label": "Firewater block", "type": "utility", "geometry": {"x_m": 267, "y_m": 85, "width_m": 35, "height_m": 36}},
+    {"id": "ADMIN-01", "label": "Administration", "type": "building", "geometry": {"x_m": 254, "y_m": 16, "width_m": 45, "height_m": 25}},
+    {"id": "ROAD-01", "label": "Internal road", "type": "road", "geometry": {"x_m": 16, "y_m": 48, "width_m": 294, "height_m": 9}}
+  ],
+  "checks": [
+    {"id": "DEMO-01", "from": "T-101", "to": "T-102", "minimum_m": 27, "basis": "nearest_edges", "source": "Fictional demo criterion"},
+    {"id": "DEMO-02", "from": "T-101", "to": "SITE", "minimum_m": 26, "basis": "nearest_edges", "source": "Fictional demo criterion"},
+    {"id": "DEMO-03", "from": "LG-01", "to": "RAIL-01", "minimum_m": 25, "basis": "nearest_edges", "source": "Fictional demo criterion"},
+    {"id": "DEMO-04", "from": "ADMIN-01", "to": "FW-01", "minimum_m": null, "basis": "nearest_edges", "source": "Pending project criterion"}
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "model_units": "mm",
+  "note": "Synthetic test fixture only, not real facility geometry or approved design",
+  "land_nodes": [
+    {
+      "id": "A",
+      "xy_mm": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "B",
+      "xy_mm": [
+        100000,
+        0
+      ]
+    },
+    {
+      "id": "C",
+      "xy_mm": [
+        100000,
+        60000
+      ]
+    },
+    {
+      "id": "D",
+      "xy_mm": [
+        60000,
+        60000
+      ]
+    },
+    {
+      "id": "E",
+      "xy_mm": [
+        60000,
+        40000
+      ]
+    },
+    {
+      "id": "F",
+      "xy_mm": [
+        0,
+        40000
+      ]
+    }
+  ],
+  "green_belts_mm": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        20000,
+        0
+      ],
+      [
+        20000,
+        25000.0
+      ],
+      [
+        0,
+        25000
+      ]
+    ],
+    [
+      [
+        10000,
+        0
+      ],
+      [
+        60000,
+        0
+      ],
+      [
+        60000,
+        25000
+      ],
+      [
+        10000,
+        25000
+      ]
+    ]
+  ],
+  "tanks": [
+    {
+      "id": "1",
+      "tag": "DEMO-TK-1",
+      "status": "EXISTING",
+      "service": "SYNTHETIC",
+      "flash_point_class": "SYNTHETIC",
+      "stored_capacity_m3": 100,
+      "size": "illustrative",
+      "roof_type": "illustrative",
+      "farm": "DEMO",
+      "source": "Synthetic test only"
+    },
+    {
+      "id": "2",
+      "tag": "DEMO-TK-2",
+      "status": "NEW",
+      "service": "SYNTHETIC",
+      "flash_point_class": "SYNTHETIC",
+      "stored_capacity_m3": 150,
+      "size": "illustrative",
+      "roof_type": "illustrative",
+      "farm": "DEMO",
+      "source": "Synthetic test only"
+    },
+    {
+      "id": "3",
+      "tag": "DEMO-TK-3",
+      "status": "FUTURE",
+      "service": "SYNTHETIC",
+      "flash_point_class": "SYNTHETIC",
+      "stored_capacity_m3": 200,
+      "size": "illustrative",
+      "roof_type": "illustrative",
+      "farm": "DEMO",
+      "source": "Synthetic test only"
+    }
+  ],
+  "road_network": {
+    "tolerance_mm": 1,
+    "objects": [
+      {
+        "id": "R1",
+        "interfaces": [
+          {
+            "id": "start",
+            "left_mm": [
+              0,
+              -3500
+            ],
+            "right_mm": [
+              0,
+              3500
+            ],
+            "center_mm": [
+              0,
+              0
+            ],
+            "width_mm": 7000
+          },
+          {
+            "id": "join",
+            "left_mm": [
+              10000,
+              3500
+            ],
+            "right_mm": [
+              10000,
+              -3500
+            ],
+            "center_mm": [
+              10000,
+              0
+            ],
+            "width_mm": 7000
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "interfaces": [
+          {
+            "id": "join",
+            "left_mm": [
+              10000,
+              -3500
+            ],
+            "right_mm": [
+              10000,
+              3500
+            ],
+            "center_mm": [
+              10000,
+              0
+            ],
+            "width_mm": 7000
+          },
+          {
+            "id": "end",
+            "left_mm": [
+              20000,
+              3500
+            ],
+            "right_mm": [
+              20000,
+              -3500
+            ],
+            "center_mm": [
+              20000,
+              0
+            ],
+            "width_mm": 7000
+          }
+        ]
+      }
+    ],
+    "links": [
+      [
+        [
+          "R1",
+          "join"
+        ],
+        [
+          "R2",
+          "join"
+        ]
+      ]
+    ],
+    "terminal_ports": [
+      [
+        "R1",
+        "start"
+      ],
+      [
+        "R2",
+        "end"
+      ]
+    ],
+    "access_root": "R1",
+    "required_objects": [
+      "R1",
+      "R2"
+    ]
+  }
+}

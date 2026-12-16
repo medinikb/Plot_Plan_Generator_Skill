@@ -1,0 +1,12 @@
+{
+  "kind": "T",
+  "units": "mm",
+  "node_mm": [0, 0],
+  "legs": [
+    {"id": "N", "angle_deg": 90, "width_mm": 7000, "length_mm": 30000},
+    {"id": "W", "angle_deg": 180, "width_mm": 7000, "length_mm": 35000},
+    {"id": "S", "angle_deg": 270, "width_mm": 7000, "length_mm": 30000}
+  ],
+  "return_radii_mm": {"N->W": 8000, "W->S": 8000},
+  "status": "ILLUSTRATIVE ONLY - NOT FOR CONSTRUCTION"
+}

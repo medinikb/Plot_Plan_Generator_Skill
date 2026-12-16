@@ -1,0 +1,6 @@
+# V4.8.0 validation
+
+- Base: V4.7.1 (158 tests). Updated discovery suite: 172 tests passed. See TEST_LOG_V4.8.txt.
+- Legacy fixed-reserve tests rewritten to exercise actual area, stale geometry, and absence of a default minimum. Added tests for residual polygons, zero residual, rear-most non-dyke facility, exclusions, berms, missing inputs, explicit project minimum, and project-specific rail scope/capacity.
+- Actual Singimari Rev07 model recalculated, unchanged facility and road geometry: legal reconstructed main parcel 461,722.072752 m², rear cutoff 563 m along the local frontage-inward axis, gross rear residual 164,170.962124 m² (35.556230%). Existing reserve was artificially restricted to approximately 30.05%. No assumed minimum applied. Known occupied/excluded footprint area and other unallocated land reported separately. No additional exclusion polygons or approved berm geometry supplied in the model; actual buildability remains HOLD.
+- This is a geometry calculation and policy upgrade, not regeneration of the Singimari DXF, statutory approval, or a general autonomous facility placement solver. Historical demos remain illustrative. All engineering and CAD release HOLDs remain.

@@ -1,0 +1,23 @@
+# V4.7.0: functional block access before road optimization
+
+## Authority and scope
+- Supplied OISD-118 June 2025: section 4.0(b,c,e), printed p.5; independent process and dyked blocks, roads as firebreaks, alternative firefighting access. Section 7.1.4(d), printed p.12: four-sided dyke access and no unrelated intervening facility. Table 1 note 1 (PDF p.25): 36 m for the specified case including a 6 m road with 15 m clearance each side; not a blanket OISD rule for every terminal facility.
+- Supplied OISD-244: 6.1(e,f), 6.4.4(e), 6.4.5(a), PDF p.26 for latter: firefighting alternative access, suitable roads and four-sided dyke access.
+- Supplied OISD-144 2026: 5.7.1, printed p.12 (PDF p.21): LPG facility access from at least two sides. 5.7.3 and 5.7.5: segregation wall at POL/LPG interface and separate emergency exit as applicable.
+- Supplied OISD-150: 4.1(f), PDF p.12 and 4.2.3, PDF p.13: all-around mound road, two-side approaches, minimum 3.5 m width.
+- Owner policy (stricter planning screen): separate LPG bottling plant, cylinder storage, mound and each hazardous process/independent tank block; ordinary small support buildings may share approved functional blocks. No universal OISD maximum road distance is asserted. 20.5 m directional gap triggers an owner review only. Owner 15 m setback is separately applied to designated battery limits, measured to the applicable road/berm edge; current unapproved pavement geometry remains HOLD.
+
+## Mandatory sequence
+1. Register actual facility and battery-limit footprints, required access faces, functional blocks, hazardous classes, vehicle types and access/egress requirements. Register POL handling functional blocks with `functional_road_blocks=[{"id":"...","members":["..."],"approved":false}]`; independent dykes/process and LPG facilities cannot be merged through this override. A provisional group remains HOLD. Grouping of ordinary buildings is permitted only subject to independent safety distances and actual access.
+2. Establish necessary loops and shared intermediate links first. Do not accept an oversized common enclosure with unrelated intervening facilities. Shared block boundaries should use a single road, not paired parallel roads. The whole LPG/POL interface must preserve required segregation; a road is not a wall.
+3. For any 8 m pavement between two designated blocks with 15 m setbacks each, the planning gap is at least 38 m, plus side berms where outside pavement. The governing interfacility rule may require more. Never insert roads into inadequate clearances; reposition facilities and recalculate all pairs.
+4. Execute `block_access.review_block_access` within `oisd_review.review` for every candidate. Closed cell and unrelated-occupant tests are geometric gates. Orthogonal rectangle midpoint rays screen obstructed facing roads; irregular and grouped footprints require full perimeter/access design HOLD. A visible road or closed cell is not proof of vehicle accessibility. Two independently usable routes after single-link blockage, actual clear width, swept path, gradient, berms, hazard zones, firewater reach and external emergency connection remain explicit HOLD pending evidence.
+5. Run road economy only after hard access geometry is satisfied. `road_economy.optimize` refuses a baseline with block-access FAIL, and rejects new access failures; no area-savings objective may override these obligations. Preserve required access when using the parallel-corridor detector, and document justified exceptions for required separate roads. Recompute the full geometry, pair review, future reserve, gate connections and CAD checks.
+6. Reject or redesign failed candidates; do not export a failed candidate as a feasible or approved layout. Diagnostic drawings must be marked REDESIGN/HOLD. Three genuinely different options still required for a new complete design.
+
+## Demonstrated limits
+V4.7 adds a gate, not a generic simultaneous placement solver or certified traffic simulator. The existing Singimari Rev05 is audited and rejected by the new gate. No corrected full-site CAD is supplied in this release. This avoids inserting roads into undersized gaps or violating the 15 m owner criterion. The relevant source files remain in the owner's project, not redistributed.
+
+
+### V4.7.1 ETP access correction
+ETP is included in the independent-block screening class under the owner planning policy. Require connected access and unobstructed faces. General facility fire access follows OISD-244 6.1(e) and 6.4.5(a); the separate four-sided ETP enclosure is a planning policy, not a universal explicit statutory requirement.

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scaled plot plan input, version 1",
+  "type": "object",
+  "required": ["schema_version", "title", "coordinate_reference", "sheet", "site", "facilities", "checks"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "title": {"$ref": "#/$defs/text"},
+    "coordinate_reference": {"$ref": "#/$defs/text"},
+    "sheet": {
+      "type": "object",
+      "required": ["paper", "scale"],
+      "properties": {
+        "paper": {"enum": ["A4", "A3", "A2", "A1"]},
+        "scale": {"$ref": "#/$defs/positive"}
+      }
+    },
+    "site": {"$ref": "#/$defs/rectangle"},
+    "facilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/facility"}
+    },
+    "checks": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/check"}
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "positive": {"type": "number", "exclusiveMinimum": 0},
+    "point": {
+      "type": "object",
+      "required": ["x_m", "y_m"],
+      "properties": {"x_m": {"type": "number"}, "y_m": {"type": "number"}}
+    },
+    "rectangle": {
+      "$ref": "#/$defs/point",
+      "required": ["width_m", "height_m"],
+      "properties": {
+        "width_m": {"$ref": "#/$defs/positive"},
+        "height_m": {"$ref": "#/$defs/positive"}
+      }
+    },
+    "circle": {
+      "$ref": "#/$defs/point",
+      "required": ["diameter_m"],
+      "properties": {"diameter_m": {"$ref": "#/$defs/positive"}}
+    },
+    "facility": {
+      "type": "object",
+      "required": ["id", "label", "type", "geometry"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text", "not": {"const": "SITE"}},
+        "label": {"$ref": "#/$defs/text"},
+        "type": {"enum": ["tank", "process", "logistics", "utility", "building", "road"]}
+      },
+      "if": {"properties": {"type": {"const": "tank"}}},
+      "then": {"properties": {"geometry": {"anyOf": [{"$ref": "#/$defs/circle"}, {"type": "null"}]}}},
+      "else": {"properties": {"geometry": {"anyOf": [{"$ref": "#/$defs/rectangle"}, {"type": "null"}]}}}
+    },
+    "check": {
+      "type": "object",
+      "required": ["id", "from", "to", "minimum_m", "basis", "source"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"},
+        "from": {"$ref": "#/$defs/text"},
+        "to": {"$ref": "#/$defs/text"},
+        "minimum_m": {"type": ["number", "null"], "minimum": 0},
+        "basis": {"const": "nearest_edges"},
+        "source": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}

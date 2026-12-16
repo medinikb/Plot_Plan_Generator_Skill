@@ -1,0 +1,7 @@
+{
+  "bounds_by_scale": {"250": [65000, 45000], "500": [66000, 46000]},
+  "panel": [140, 90], "legend": [80, 50],
+  "facility_count": 4, "sheet": "AUTO", "orientation": "AUTO",
+  "minimum_feature_mm": 1500, "minimum_printed_feature_mm": 2.0,
+  "allow_continuation": false
+}

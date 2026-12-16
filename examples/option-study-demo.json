@@ -1,0 +1,615 @@
+{
+  "title": "Synthetic rectangle screening example, NOT a terminal layout",
+  "land_mode": "free",
+  "basis_status": "ASSUMED",
+  "required_facilities": {
+    "F1": 100,
+    "F2": 100
+  },
+  "candidates": [
+    {
+      "id": "C1",
+      "land_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            60,
+            45
+          ],
+          [
+            0,
+            45
+          ]
+        ]
+      ],
+      "facility_polygons": {
+        "F1": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            10,
+            20
+          ]
+        ],
+        "F2": [
+          [
+            30,
+            10
+          ],
+          [
+            40,
+            10
+          ],
+          [
+            40,
+            20
+          ],
+          [
+            30,
+            20
+          ]
+        ]
+      },
+      "developed_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            55,
+            0
+          ],
+          [
+            55,
+            35
+          ],
+          [
+            0,
+            35
+          ]
+        ]
+      ],
+      "optional_reserve_polygons": [],
+      "checks": {
+        "scope_design_basis": {
+          "status": "HOLD",
+          "evidence": "Synthetic input, not approved"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "land_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            70,
+            0
+          ],
+          [
+            70,
+            50
+          ],
+          [
+            0,
+            50
+          ]
+        ]
+      ],
+      "facility_polygons": {
+        "F1": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            10,
+            20
+          ]
+        ],
+        "F2": [
+          [
+            35,
+            15
+          ],
+          [
+            45,
+            15
+          ],
+          [
+            45,
+            25
+          ],
+          [
+            35,
+            25
+          ]
+        ]
+      },
+      "developed_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            60,
+            35
+          ],
+          [
+            0,
+            35
+          ]
+        ]
+      ],
+      "optional_reserve_polygons": [
+        [
+          [
+            0,
+            35
+          ],
+          [
+            70,
+            35
+          ],
+          [
+            70,
+            45
+          ],
+          [
+            0,
+            45
+          ]
+        ]
+      ],
+      "checks": {
+        "scope_design_basis": {
+          "status": "HOLD",
+          "evidence": "Synthetic input, not approved"
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "land_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            80,
+            0
+          ],
+          [
+            80,
+            65
+          ],
+          [
+            0,
+            65
+          ]
+        ]
+      ],
+      "facility_polygons": {
+        "F1": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            10,
+            20
+          ]
+        ],
+        "F2": [
+          [
+            40,
+            20
+          ],
+          [
+            50,
+            20
+          ],
+          [
+            50,
+            30
+          ],
+          [
+            40,
+            30
+          ]
+        ]
+      },
+      "developed_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            65,
+            35
+          ],
+          [
+            0,
+            35
+          ]
+        ]
+      ],
+      "optional_reserve_polygons": [
+        [
+          [
+            0,
+            35
+          ],
+          [
+            80,
+            35
+          ],
+          [
+            80,
+            60
+          ],
+          [
+            0,
+            60
+          ]
+        ]
+      ],
+      "checks": {
+        "scope_design_basis": {
+          "status": "HOLD",
+          "evidence": "Synthetic input, not approved"
+        }
+      }
+    },
+    {
+      "id": "C4",
+      "land_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            65,
+            50
+          ],
+          [
+            0,
+            50
+          ]
+        ]
+      ],
+      "facility_polygons": {
+        "F1": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            10,
+            20
+          ]
+        ],
+        "F2": [
+          [
+            30,
+            10
+          ],
+          [
+            40,
+            10
+          ],
+          [
+            40,
+            20
+          ],
+          [
+            30,
+            20
+          ]
+        ]
+      },
+      "developed_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            55,
+            0
+          ],
+          [
+            55,
+            35
+          ],
+          [
+            0,
+            35
+          ]
+        ]
+      ],
+      "optional_reserve_polygons": [
+        [
+          [
+            0,
+            35
+          ],
+          [
+            65,
+            35
+          ],
+          [
+            65,
+            45
+          ],
+          [
+            0,
+            45
+          ]
+        ]
+      ],
+      "checks": {
+        "scope_design_basis": {
+          "status": "HOLD",
+          "evidence": "Synthetic input, not approved"
+        }
+      }
+    },
+    {
+      "id": "C5",
+      "land_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            55,
+            0
+          ],
+          [
+            55,
+            40
+          ],
+          [
+            0,
+            40
+          ]
+        ]
+      ],
+      "facility_polygons": {
+        "F1": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            10,
+            20
+          ]
+        ],
+        "F2": [
+          [
+            15,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            15,
+            25
+          ]
+        ]
+      },
+      "developed_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            35
+          ],
+          [
+            0,
+            35
+          ]
+        ]
+      ],
+      "optional_reserve_polygons": [],
+      "checks": {
+        "scope_design_basis": {
+          "status": "HOLD",
+          "evidence": "Synthetic input, not approved"
+        }
+      }
+    },
+    {
+      "id": "C6",
+      "land_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            65,
+            55
+          ],
+          [
+            0,
+            55
+          ]
+        ]
+      ],
+      "facility_polygons": {
+        "F1": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            10,
+            20
+          ]
+        ],
+        "F2": [
+          [
+            25,
+            25
+          ],
+          [
+            35,
+            25
+          ],
+          [
+            35,
+            35
+          ],
+          [
+            25,
+            35
+          ]
+        ]
+      },
+      "developed_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            55,
+            0
+          ],
+          [
+            55,
+            45
+          ],
+          [
+            0,
+            45
+          ]
+        ]
+      ],
+      "optional_reserve_polygons": [
+        [
+          [
+            0,
+            45
+          ],
+          [
+            65,
+            45
+          ],
+          [
+            65,
+            55
+          ],
+          [
+            0,
+            55
+          ]
+        ]
+      ],
+      "checks": {
+        "scope_design_basis": {
+          "status": "HOLD",
+          "evidence": "Synthetic input, not approved"
+        }
+      }
+    }
+  ]
+}

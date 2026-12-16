@@ -1,0 +1,8 @@
+..................A 790 533 {'CONDITIONAL_MEETS': 246, 'HOLD': 62, 'MEETS_NUMERIC': 17} {'HOLD': 45, 'MEETS_NUMERIC': 60, 'CONDITIONAL_MEETS': 126}
+B 440 652 {'CONDITIONAL_MEETS': 267, 'HOLD': 67, 'MEETS_NUMERIC': 17} {'HOLD': 45, 'MEETS_NUMERIC': 60, 'CONDITIONAL_MEETS': 126}
+C 445 633 {'CONDITIONAL_MEETS': 267, 'HOLD': 67, 'MEETS_NUMERIC': 17} {'HOLD': 45, 'MEETS_NUMERIC': 60, 'CONDITIONAL_MEETS': 126}
+.............................................................................................................................
+----------------------------------------------------------------------
+Ran 143 tests in 10.604s
+
+OK
